@@ -1,0 +1,55 @@
+.userTable {
+  width: 100%;
+  margin: 30px auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Table */
+.userTable table {
+  width: 100%;
+  table-layout: fixed; /* ⭐ key to avoid horizontal scroll */
+  border-collapse: collapse;
+}
+
+/* Header */
+.userTable table thead th {
+  background-color: darkcyan;
+  color: white;
+  text-align: center;
+  vertical-align: middle;
+  padding: 10px;
+  font-size: 14px;
+  word-wrap: break-word;
+}
+
+/* Body cells */
+.userTable table tbody td {
+  padding: 8px;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 13px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+/* Reduce wide columns */
+.userTable table th,
+.userTable table td {
+  max-width: 120px;
+}
+
+/* Action buttons */
+.actionButtons {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap; /* ⭐ prevent overflow */
+}
+
+.actionButtons button {
+  padding: 4px 8px;
+  font-size: 12px;
+}
